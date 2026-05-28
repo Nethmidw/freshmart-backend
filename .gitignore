@@ -1,0 +1,5 @@
+venv/
+freshmart.db
+__pycache__/
+*.pyc
+.env
